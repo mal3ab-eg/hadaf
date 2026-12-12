@@ -176,7 +176,7 @@ h1 .grad{background:linear-gradient(90deg,var(--brand-2),var(--gold));-webkit-ba
 .assistant p{color:#dcc5c7;margin:0 0 14px}
 .assistant .note{font-size:14px;color:var(--dim);margin:0}
 .assistant .note a{color:var(--brand-2)}
-.assistant .phone{width:min(260px,60vw);margin:0 auto}
+.assistant .phone{width:min(212px,52vw);margin:0 auto}
 
 /* faq */
 .faq{display:grid;gap:12px;max-width:52em}
@@ -242,7 +242,7 @@ h1 .grad{background:linear-gradient(90deg,var(--brand-2),var(--gold));-webkit-ba
   .videos{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr}
   .assistant{grid-template-columns:1fr;padding:24px}
-  .assistant .phone{order:-1;width:min(230px,60vw)}
+  .assistant .phone{order:-1;width:min(210px,52vw)}
   .sec{padding:48px 0 4px}
   .band{padding:32px 20px}
 }
