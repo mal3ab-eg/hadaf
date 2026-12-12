@@ -1,2 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://mal3ab-eg.github.io/hadaf/</loc><changefreq>daily</changefreq><priority>1.0</priority></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://mal3ab-eg.github.io/hadaf/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://mal3ab-eg.github.io/hadaf/5-hadaf-shot-matches.png</image:loc>
+      <image:title>ماتشات اليوم والقنوات الناقلة في تطبيق هدّاف</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mal3ab-eg.github.io/hadaf/6-hadaf-shot-match.png</image:loc>
+      <image:title>شاشة الماتش في هدّاف: النتيجة والمعلّق والقناة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mal3ab-eg.github.io/hadaf/7-hadaf-shot-standings.png</image:loc>
+      <image:title>جدول الترتيب والهدافين في هدّاف</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mal3ab-eg.github.io/hadaf/8-hadaf-shot-account.png</image:loc>
+      <image:title>شاشة حسابي والمفضلة ومساعد هدّاف</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://mal3ab-eg.github.io/hadaf/9-hadaf-video-56s.jpg</video:thumbnail_loc>
+      <video:title>إعلان هدّاف — كل مميزات التطبيق في دقيقة</video:title>
+      <video:description>جولة في شاشات تطبيق هدّاف: مواعيد المباريات والقنوات الناقلة، النتائج، الترتيب، والأخبار بالعربي.</video:description>
+      <video:content_loc>https://mal3ab-eg.github.io/hadaf/11-hadaf-video-56s.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-12-12</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://mal3ab-eg.github.io/hadaf/10-hadaf-video-30s.jpg</video:thumbnail_loc>
+      <video:title>إعلان هدّاف — النسخة القصيرة 30 ثانية</video:title>
+      <video:description>نفس الجولة في شاشات هدّاف في نص دقيقة.</video:description>
+      <video:content_loc>https://mal3ab-eg.github.io/hadaf/12-hadaf-video-30s.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-12</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://mal3ab-eg.github.io/hadaf/whats-new.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>
