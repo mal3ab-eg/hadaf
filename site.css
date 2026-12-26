@@ -256,3 +256,15 @@ h1 .grad{background:linear-gradient(90deg,var(--brand-2),var(--gold));-webkit-ba
   .cta-row .btn{width:100%}
   .header-cta .btn{width:auto;padding:10px 16px;font-size:14.5px}
 }
+
+/* sticky mobile download bar (shared by every page) */
+.sticky-dl{display:none}
+@media(max-width:920px){
+  .sticky-dl{display:flex;position:fixed;inset-inline:0;bottom:0;z-index:60;gap:12px;align-items:center;
+    background:rgba(12,7,8,.97);border-top:1px solid var(--line);padding:10px 14px;
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .sticky-dl .txt{font-size:13px;line-height:1.35;color:var(--muted);flex:1 1 auto;min-width:0}
+  .sticky-dl .txt b{color:var(--text);display:block;font-size:14px}
+  .sticky-dl .btn{width:auto;flex:0 0 auto;padding:12px 18px;font-size:15px}
+  body{padding-bottom:78px}
+}
